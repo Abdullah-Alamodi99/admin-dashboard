@@ -87,12 +87,6 @@ Admin dashboard/
 ### Settings Page
 ![Settings](screenshots/settings.png)
 
-## 🚀 How to Run
-
-1. Clone the repository:
-```bash
-git clone https://github.com/Abdullah-Alamodi99/admin-dashboard.git 
-
 ## 🌐 Live Demo
  
 [Admin Dashboard](https://admin-dashboard.netlify.app)
