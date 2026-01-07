@@ -9,6 +9,7 @@ This project focuses on **UI design, layout structure, and reusable CSS componen
 ## 📌 Overview
 
 The dashboard includes multiple pages such as:
+
 - Dashboard
 - Settings
 - Profile
@@ -19,6 +20,7 @@ The dashboard includes multiple pages such as:
 - Plans
 
 It is designed to demonstrate **frontend skills**, including:
+
 - Clean HTML structure
 - Custom CSS framework
 - Responsive layout
@@ -44,11 +46,11 @@ It is designed to demonstrate **frontend skills**, including:
 
 ## 🛠 Technologies Used
 
-- HTML5  
-- CSS3  
-- Font Awesome  
-- Google Fonts  
-- Custom CSS framework  
+- HTML5
+- CSS3
+- Font Awesome
+- Google Fonts
+- Custom CSS framework
 
 ---
 
@@ -65,31 +67,31 @@ Admin dashboard/
 │── plans.html
 │
 │── assets/
-│   ├── css/
-│   │   ├── framework.css
-│   │   └── master.css
-│   ├── images/
-│   │   └── avatar.webp
+│ ├── css/
+│ │ ├── framework.css
+│ │ └── master.css
+│ ├── images/
+│ │ └── avatar.webp
 │
 │── screenshots/
-│   ├── dashboard.png
-│   ├── settings.png
+│ ├── dashboard.png
+│ ├── settings.png
 │
 │── README.md
 │── .gitignore
 
-
 ## 🖼 Screenshots
 
 ### Dashboard Page
+
 ![Dashboard](screenshots/dashboard.png)
 
 ### Settings Page
+
 ![Settings](screenshots/settings.png)
- 
 
 ## 🌐 Live Demo
- 
+
 [Admin Dashboard](https://Abdullah-Alamodi99.github.io/admin-dashboard)
 
 ##👤 Author
